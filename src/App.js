@@ -17,7 +17,7 @@ import { createTheme, ThemeProvider } from '@mui/material/styles';
 const defaultTheme = createTheme({
   palette: {
     primary: {
-      main: '#1976d2', // Isko green (#2e7d32) karke PR dikhana!
+      main: '#68dcdcff', // Isko green (#2e7d32) karke PR dikhana!
     },
   },
 });
